@@ -1,0 +1,214 @@
+<p> </p>
+
+<p> </p>
+
+<p> </p>
+
+<p><meta charset="UTF-8"></p>
+
+<p> </p>
+<title></title>
+<p><meta name="viewport" content="width=device-width, initial-scale=1.0"></p>
+
+<p>
+<style type="text/css"></p>
+
+<p>body {</p>
+
+<p>margin: 0;</p>
+
+<p>height: 100vh;</p>
+
+<p>background: linear-gradient(135deg, #ff9a9e, #fad0c4);</p>
+
+<p>display: flex;</p>
+
+<p>justify-content: center;</p>
+
+<p>align-items: center;</p>
+
+<p>font-family: Arial, sans-serif;</p>
+
+<p>overflow: hidden;</p>
+
+<p>}</p>
+
+<p>.card {</p>
+
+<p>background: white;</p>
+
+<p>padding: 30px;</p>
+
+<p>border-radius: 20px;</p>
+
+<p>text-align: center;</p>
+
+<p>box-shadow: 0 10px 30px rgba(0,0,0,0.2);</p>
+
+<p>width: 90%;</p>
+
+<p>max-width: 350px;</p>
+
+<p>position: relative;</p>
+
+<p>}</p>
+
+<p>h1 {</p>
+
+<p>color: #ff4d6d;</p>
+
+<p>margin-bottom: 25px;</p>
+
+<p>}</p>
+
+<p>button {</p>
+
+<p>padding: 12px 25px;</p>
+
+<p>font-size: 16px;</p>
+
+<p>border: none;</p>
+
+<p>border-radius: 25px;</p>
+
+<p>cursor: pointer;</p>
+
+<p>}</p>
+
+<p>.yes {</p>
+
+<p>background: #ff4d6d;</p>
+
+<p>color: white;</p>
+
+<p>}</p>
+
+<p>.no {</p>
+
+<p>background: #ddd;</p>
+
+<p>position: absolute;</p>
+
+<p>left: 20px;</p>
+
+<p>top: 120px;</p>
+
+<p>}</p>
+
+<p>
+</style>
+</p>
+
+<p> </p>
+
+<p> </p>
+
+<p> </p>
+
+<p> </p>
+
+<div class="card">
+<p> </p>
+
+<p> </p>
+
+<h1><img alt="💘" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeoH3Lsa4ShZxzTYMx80dGqw0lUQuO0vKwXAhwV2GfuK2g3BGne8FCxvI6IhCK1EMQPWtwXlHX_yP-wjEDS6Y0wrRp97mtlp5jAcw91B3WhfW4wZzS7fDtAbqL0unEjL-SZv85BYhwBBqFkaDLKqwAqtrRO-z0=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /> yourname, will you be my Valentine? <img alt="💘" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXeAW3HY1PSEQ_UHxYQRdvsRoxBji173mos1OZB9L_l1BXlXGqOHu1Y8I2NTv-1HnlrJpdPQMIC7vVK75GysGLDuVvQw977IM-vFqE5Ug7GM1K-XARJZYI-qOsqMUlpfAsROfyOFOxo3cRcIMnJOuvgy0zx8kJQ=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /></h1>
+
+<p> </p>
+
+<p><button class="yes" onclick="yesClick()">Yes <img alt="❤️" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcVHsYkXGDKgd-bxueluroBSq0KB53fYQ2rwP1MJHzd1S-BIoOKiezq3euuqE-_EwmHcdbmHzY35kAHSlu1rFjVUUO-4qDZGlW49XyY08J8C-696nsDd7J-LejeFp0bKHjkKV_cqX3f9d_IBiOXMsWae9japGI=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /></button></p>
+
+<p><button class="no" id="noBtn">No <img alt="😢" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXd9tFYdVtkKlj8sgV_NMzWn2iDZjnA0P0yuO7uL4dqT1g4QSwoBqn-fZXCYMkSoAn1anyfoPkVzX5x81xoQttHXfhkgL0-gpEXSlcKoJyjlJYBZL8Wkk-K7eZhN1N-k7nfXwXRbw6A16jMiv6_eOEtSXkEkOfc=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /></button></p>
+
+<p> </p>
+</div>
+
+<p> </p>
+
+<p> </p>
+
+<p><script></p>
+
+<p>const noBtn = document.getElementById("noBtn");</p>
+
+<p>const card = document.querySelector(".card");</p>
+
+<p> </p>
+
+<p>function randomMove() {</p>
+
+<p>const maxX = card.clientWidth - noBtn.offsetWidth;</p>
+
+<p>const maxY = card.clientHeight - noBtn.offsetHeight;</p>
+
+<p> </p>
+
+<p>const x = Math.random() * maxX;</p>
+
+<p>const y = Math.random() * maxY;</p>
+
+<p> </p>
+
+<p>noBtn.style.left = x + "px";</p>
+
+<p>noBtn.style.top = y + "px";</p>
+
+<p>}</p>
+
+<p> </p>
+
+<p>// No button keeps moving</p>
+
+<p>setInterval(randomMove, 700);</p>
+
+<p> </p>
+
+<p>function yesClick() {</p>
+
+<p>document.body.innerHTML = `</p>
+
+<p><div style="</p>
+
+<p>display:flex;</p>
+
+<p>flex-direction:column;</p>
+
+<p>justify-content:center;</p>
+
+<p>align-items:center;</p>
+
+<p>height:100vh;</p>
+
+<p>background:#ff9a9e;</p>
+
+<p>color:white;</p>
+
+<p>text-align:center;</p>
+
+<p>padding:20px;</p>
+
+<p>"></p>
+
+<p><h1><img alt="💖" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXc-VI7ZE6ON65APxyP9Lxjyt68MpMPc0EE3P0jVRMFjC7PkRvcvCbLlkp5078-uKih9Ckq7cJ37dud4DJlZmWlSkmfIzevd2DmC2NHsU6mrQwaKEZhDQRGLLyVf4dI9teIwYnGbbsKoNdGN7bdjJ7ThBYzt_w=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /> Yayyy yourname! I knew it <img alt="😍" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXf7Y8NaOVhkeK-3p-2wafAn235N7dgiFUy3MIM_-szyZG7IjXDxu6S1mzMV6l90KXDWMbX4uNJaaoKhLxqMhcOhGtXzKzv1M-WldcXeKVB5uROQF1f8towivvFJ-e_GEKqn3j1_IMfTVjGUJVgrzAuudOnuISE=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /><img alt="💖" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXegN2I4LbvWqF6fFNZvBU483ml5Xn2fAM3zhZqrXJ7i0O-wJe1iZTZoNpA1ZXIA-rpEikvH8b5j-UWAGX0t_qZnXafOpjRNL9yMihK6B7Afi_zQV0ZwNfUdWAGbqbO4PvMrpWgdVmzag90-I40JVLXZ9oZMu4w=s320?key=s_Z1SsuonE1sySLJ--ALEA" title="" /></h1></p>
+
+<p><img</p>
+
+<p>src="<a href="https://www.google.com/url?q=https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif&amp;sa=D&amp;source=editors&amp;ust=1770536185006308&amp;usg=AOvVaw1rsl6KyHxWcOtLCO93ORxd">https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif</a>"</p>
+
+<p>alt="Dancing girl"</p>
+
+<p>style="width:250px; margin-top:20px; border-radius:20px;"</p>
+
+<p>></p>
+
+<p></div>`;</p>
+
+<p>}</p>
+
+<p></script></p>
+
+<p> </p>
+
+<p> </p>
+
+<p> </p>
